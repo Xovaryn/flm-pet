@@ -60,7 +60,7 @@ FL Studio Mobile（5.0.5 / 5.0.4 汉化客户端）里的「桌宠」可以换�
 | 文件 | 必填 | 作用 |
 |---|---|---|
 | `pet.json` | ✅ | 名字、作者、动画参数 |
-| `images/idle.png` | ✅ | 待机图；没有它也可以，第一个动画帧会兜底 |
+| `images/idle.png` | 建议 | 待机图。没有它也行：有 `frame_1` 时用第一帧兜底（也支持 `idle.jpg`） |
 | `images/frame_N.png` | 可选 | 动画帧，N 从 1 开始；有几张就几帧 |
 | `images/drag.png` | 可选 | 拖住桌宠时显示的静态图 |
 | `images/drag_N.png` | 可选 | 拖住时循环播放的帧（速度 `animation.dragFrameMs`，默认 110ms） |
