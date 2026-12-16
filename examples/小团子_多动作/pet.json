@@ -1,0 +1,57 @@
+{
+  "name": "小团子·多动作",
+  "author": "FLM 汉化 · 示例",
+  "type": "frames",
+  "animation": {
+    "playFrames": 8,
+    "beatsPerLoop": 2,
+    "frameMs": 0,
+    "loopMode": "forward",
+    "bpmSync": false,
+    "breathe": {
+      "amp": 0,
+      "periodMs": 800
+    },
+    "float": {
+      "amp": 0,
+      "periodMs": 1000
+    },
+    "sway": {
+      "amp": 0,
+      "periodMs": 1200
+    }
+  },
+  "clips": [
+    {
+      "id": "stepping",
+      "name": "踏步",
+      "dir": "images",
+      "beatsPerLoop": 2,
+      "loopMode": "forward"
+    },
+    {
+      "id": "wave",
+      "name": "挥手",
+      "dir": "clips/wave",
+      "beatsPerLoop": 2,
+      "loopMode": "forward"
+    },
+    {
+      "id": "pulse",
+      "name": "呼吸",
+      "dir": "images",
+      "beatsPerLoop": 1,
+      "expr": "frame = mod(floor(beat * frames * 0.5), frames); s = abs(sin(t * 2.0)); scale = 1.0 + 0.12 * s; dy = -12.0 * s;"
+    }
+  ],
+  "escape": {
+    "dragSec": 5,
+    "durationSec": 0,
+    "autoDuration": true,
+    "loops": 1,
+    "shake": {
+      "amp": 10,
+      "periodMs": 250
+    }
+  }
+}
